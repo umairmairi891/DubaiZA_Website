@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+.icon_animation{
+    animation:Star_animation 4s infinite ease-in-out;
+    transition: all 4s;
+}
+
+@keyframes Star_animation {
+    0%{
+        color: rgb(170, 170, 6);
+        fill: rgb(170, 170, 6);
+    }
+    50%{
+        color: yellow;
+        fill: yellow;
+    }
+    100%{
+        
+        color: rgb(170, 170, 6);
+        fill: rgb(170, 170, 6);
+    }
+}
+.scrollbar::-webkit-scrollbar{
+    display: none;
+}
