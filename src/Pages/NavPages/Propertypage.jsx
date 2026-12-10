@@ -4,6 +4,7 @@ import { LucideMenu, ChevronDown, Heart, Phone, ChevronUp, MessageCircle, Clock,
 import Button from '../../Components/Button';
 import Breadcrumbs from '../Navbar/BreadCrumbs';
 function Propertypage() {
+
     const filters = [
         {
             id: 1,
@@ -11,7 +12,7 @@ function Propertypage() {
             input: (
                 <ul className='flex flex-col gap-5 w-full'>
                     <li>Motors</li>
-                    <li>Property</li>
+                    <li className='bg-red-200 rounded-xl px-5 py-2'>Property</li>
                     <li>Jobs</li>
                     <li>Electronics</li>
                     <li>Gardan</li>

@@ -13,7 +13,6 @@ import Mobile from './Pages/Mobile.jsx'
 import Service from './Pages/Service.jsx'
 import Classified from './Pages/Classified.jsx'
 import Community from './Pages/Community.jsx'
-import Propertypage from './Pages/NavPages/propertypage.jsx'
 import Jobspage from './Pages/NavPages/Jobspage.jsx'
 import Electronicpage from './Pages/NavPages/Electronicpage.jsx'
 import Furniturepage from './Pages/NavPages/Furniturepage.jsx'
@@ -24,7 +23,8 @@ import Communitypage from './Pages/NavPages/Communitypage.jsx'
 import Motorpage from './Pages/NavPages/Motorpage.jsx'
 import { Provider } from 'react-redux'
 import { store } from './Context/store.js'
-
+import Propertypage from './Pages/NavPages/Propertypage.jsx'
+ 
 const router = createBrowserRouter([
   {
     path: '/',
